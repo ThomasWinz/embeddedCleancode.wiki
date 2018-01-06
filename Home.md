@@ -23,7 +23,7 @@ Der professionelle Entwickler wird zukünftig daran zu erkennen sein, dass dies
 
 
 ## UNSERE WERTE
-Um erfolgreich Software zu entwickeln sind Werte, wie die von [Extreme Programming],(https://de.wikipedia.org/wiki/Extreme_Programming) zwingend notwendig. 
+Um erfolgreich Software zu entwickeln sind Werte, wie die von [Extreme Programming](https://de.wikipedia.org/wiki/Extreme_Programming) zwingend notwendig. 
 
 
 | FUNDAMENT DER ENTWICKLUNG| HANDWERKLICHE KUNST | VERANTWORTUNG WAHREN  |
